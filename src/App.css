@@ -1,0 +1,54 @@
+.Card {
+  width: 250px;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(253, 253, 253);
+  border-radius: 10px;
+  gap: 20px;
+  max-height: 480px;
+}
+
+.Card-list {
+  width: 400px;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(70, 125, 235);
+  border-radius: 10px;
+  gap: 20px;
+}
+.card-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 70%;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.my-product-list {
+  border: 1px solid rgb(30, 28, 28);
+  background-color: rgb(107, 190, 182);
+  box-shadow: 10px 10px 2px rgb(242, 240, 240);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.button-section {
+  padding: 20px;
+  display: flex;
+  gap: 10px;
+}
